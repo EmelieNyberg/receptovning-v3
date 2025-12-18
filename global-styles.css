@@ -1,0 +1,31 @@
+/* VARIABLES */
+
+:root {
+    /* Colors */
+    --bg-color-primary: hsla(0, 100%, 32%, 0.3);
+    --bg-color-secondary: hsl(0, 0%, 99%);
+    --bg-color-recipe-subtitle: hsl(0, 0%, 92%);
+    --bg-color-btn: hsl(0, 3%, 83%);
+
+    --text-color-primary: hsl(0, 0%, 0%);
+    --text-color-h1: hsl(0, 100%, 32%);
+    --text-color-logo: hsl(0, 100%, 32%);
+    --text-color-error: hsl(0, 75%, 55%);
+
+    /* Font family */
+    --font-primary: "Open Sans", sans-serif;
+    --font-secondary: "Caveat", cursive;
+
+    /* Font size */
+    --font-size-logo: 2rem;
+    --font-size-h1: 1.75rem;
+    --font-size-h2: 1.5rem;
+
+    /* Gap */
+    --gap-sm: 1rem;
+    --gap-lg: 1.5rem;
+    --gap-xlg: 3rem;
+
+    /* Border radius */
+    --border-radius: 0.5rem;
+}

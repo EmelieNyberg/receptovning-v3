@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+		rel="stylesheet">
+	<link rel="stylesheet" href="global-styles.css">
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+	<header class="site-header">
+		<nav class="site-header__nav">
+			<a class="site-header__logo" href="all-recipes.html">Receptakuten</a>
+
+			<ul class="site-header__nav-list">
+				<li class="site-header__nav-item">
+					<a class="site-header__nav-link" href="all-recipes.html">Alla recept</a>
+				</li>
+				<li class="site-header__nav-item">
+					<a class="site-header__nav-link" href="#om-oss">Om oss</a>
+				</li>
+				<li class="site-header__nav-item">
+					<a class="site-header__nav-link" href="#kontakt">Kontakt</a>
+				</li>
+			</ul>
+
+			<button class="site-header__login-button">Logga in</button>
+		</nav>
+	</header>
+
+	<main>
+		<section class="hero">
+			<img class="hero__image" src="assets/pannkaka_hero2.jpg" alt="">
+			<p class="hero__decoration" aria-hidden="true">
+				Pannkakor i alla former
+			</p>
+		</section>
+
+		<section class="recipes" aria-labelledby="recipes-title">
+			<h1 id="recipes-title" class="recipes__title">
+				Hitta ditt nya favoritrecept!
+			</h1>
+
+			<div class="recipes__grid">
+
+				<article class="recipes__card">
+					<a href="index.html" class="recipes__link">
+						<figure class="recipes__figure">
+							<img class="recipes__image" src="assets/frasig-pannkaka.jpg"
+								alt="En tallrik med klassiska tunna pannkakor toppade med grädde och bär">
+						</figure>
+						<h2 class="recipes__card-title">Klassiska pannkakor</h2>
+						<p class="recipes__card-text">
+							Gör traditionella tunna pannkakor med detta enkla och goda pannkaksrecept.
+						</p>
+					</a>
+				</article>
+
+				<article class="recipes__card">
+					<a href="index.html" class="recipes__link">
+						<figure class="recipes__figure">
+							<img class="recipes__image" src="assets/amerikanska_pannkakor.jpg"
+								alt="Staplade amerikanska pannkakor med blåbär, jordgubbar och lönnsirap">
+						</figure>
+						<h2 class="recipes__card-title">Amerikanska pannkakor</h2>
+						<p class="recipes__card-text">
+							Amerikanska pannkakor, som är lite mindre och tjockare, med bär och lönnsirap.
+						</p>
+					</a>
+				</article>
+
+				<article class="recipes__card">
+					<a href="index.html" class="recipes__link">
+						<figure class="recipes__figure">
+							<img class="recipes__image" src="assets/japanska-pannkakor.jpg"
+								alt="Pannkakstårta i skivor med bär och florsocker på toppen">
+						</figure>
+						<h2 class="recipes__card-title">Japanska pannkakor</h2>
+						<p class="recipes__card-text">
+							Gör en hel tårta av pannkakor! Perfekt till lyxfrukost eller tårtbuffé.
+						</p>
+					</a>
+				</article>
+
+				<article class="recipes__card">
+					<a href="index.html" class="recipes__link">
+						<figure class="recipes__figure">
+							<img class="recipes__image" src="assets/pannkakor_surdeg.jpg"
+								alt="Pannkakstårta i skivor med bär och florsocker på toppen">
+						</figure>
+						<h2 class="recipes__card-title">Pannkakstårta</h2>
+						<p class="recipes__card-text">
+							Gör en hel tårta av pannkakor! Perfekt till lyxfrukost eller tårtbuffé.
+						</p>
+					</a>
+				</article>
+
+				<article class="recipes__card">
+					<a href="index.html" class="recipes__link">
+						<figure class="recipes__figure">
+							<img class="recipes__image" src="assets/pannkakor_med_bar.jpg"
+								alt="Pannkakstårta i skivor med bär och florsocker på toppen">
+						</figure>
+						<h2 class="recipes__card-title">Ugnspannkaka</h2>
+						<p class="recipes__card-text">
+							Gör en hel tårta av pannkakor! Perfekt till lyxfrukost eller tårtbuffé.
+						</p>
+					</a>
+				</article>
+
+				<article class="recipes__card">
+					<a href="index.html" class="recipes__link">
+						<figure class="recipes__figure">
+							<img class="recipes__image" src="assets/rullade-pannkakor.jpg"
+								alt="Pannkakstårta i skivor med bär och florsocker på toppen">
+						</figure>
+						<h2 class="recipes__card-title">Pannkaksrullar</h2>
+						<p class="recipes__card-text">
+							Gör en hel tårta av pannkakor! Perfekt till lyxfrukost eller tårtbuffé.
+						</p>
+					</a>
+				</article>
+
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<footer class="footer">
+			<nav aria-label="Sidfotsnavigation">
+				<div class="footer__grid">
+
+					<section class="footer__section">
+						<h2 class="footer__title">Om Receptakuten</h2>
+						<ul class="footer__list">
+							<li><a href="#">Vår vision</a></li>
+							<li><a href="#">Teamet</a></li>
+							<li><a href="#">Press & media</a></li>
+							<li><a href="#">Jobba hos oss</a></li>
+						</ul>
+					</section>
+
+					<section class="footer__section">
+						<h2 class="footer__title">Hjälp & support</h2>
+						<ul class="footer__list">
+							<li><a href="#">Vanliga frågor</a></li>
+							<li><a href="#">Kontakta oss</a></li>
+							<li><a href="#">Integritetspolicy</a></li>
+							<li><a href="#">Cookies</a></li>
+						</ul>
+					</section>
+
+					<section class="footer__section">
+						<h2 class="footer__title">Följ oss</h2>
+						<ul class="footer__list">
+							<li><a href="#">Instagram</a></li>
+							<li><a href="#">Facebook</a></li>
+							<li><a href="#">Pinterest</a></li>
+							<li><a href="#">Nyhetsbrev</a></li>
+						</ul>
+					</section>
+
+				</div>
+			</nav>
+
+			<aside class="feedback">
+
+				<h2 class="feedback__titel">Tyck till om oss och vinn ett presentkort!</h2>
+
+				<!-- Öppna knapp för modal -->
+				<button onclick="document.getElementById('viewModal').showModal()" class="feedback__open-button">Till
+					undersökningen</button>
+
+				<dialog id="viewModal" class="feedback__dialog">
+					<div class="feedback__dialog-inner">
+
+						<!-- Close knapp för modalen -->
+						<div class="">
+							<button type="button" class="feedback__close-button"
+								onclick="document.getElementById('viewModal').close()" aria-label="Stäng">
+								X
+							</button>
+						</div>
+
+						<!-- FORMULÄR -->
+						<form action="" method="POST" aria-labelledby="form-titel" class="feedback__form">
+
+							<h2 id="form-titel" class="feedback__form-titel">Tyck till om oss!</h2>
+
+							<div class="feedback__fields">
+
+								<!-- Namn -->
+								<div class="feedback__field">
+									<label for="user-name">Namn <span class="feedback__required-mark" aria-hidden="true">*</span>
+									</label>
+									<input type="text" name="name" id="user-name" autocomplete="name" required>
+								</div>
+
+								<!-- Email -->
+								<div class="feedback__field">
+									<label for="user-email">E-post <span class="feedback__required-mark" aria-hidden="true">*</span>
+									</label>
+									<input type="email" name="email" id="user-email" autocomplete="email" required>
+								</div>
+
+								<!-- Datum -->
+								<div class="feedback__field">
+									<label for="purchase-date">När gjorde du ditt senaste köp hos oss?</label>
+									<input type="date" id="purchase-date" name="purchase_date" />
+								</div>
+
+								<!-- Rating -->
+								<div class="feedback__field">
+									<label for="rating">Hur upplevde du ditt senaste köp?</label>
+									<input type="range" id="rating" name="rating" min="0" max="10" step="1" list="rating-markers" />
+									<datalist id="rating-markers">
+										<option value="0">Dåligt</option>
+										<option value="5">Bra</option>
+										<option value="10">Mycket bra</option>
+									</datalist>
+								</div>
+
+								<!-- Checkbox -->
+								<div class="feedback__field">
+									<fieldset class="">
+										<legend>Hur hittade ni oss?</legend>
+
+										<p id="source-hint">Du kan välja ett eller flera alternativ</p>
+
+										<div class="feedback__checkbox-item">
+											<input type="checkbox" name="source" value="social" id="source-social"
+												aria-describedby="source-hint" />
+											<label for="source-social">Sociala Medier</label>
+										</div>
+
+										<div class="feedback__checkbox-item">
+											<input type="checkbox" name="source" value="google" id="source-google"
+												aria-describedby="source-hint" />
+											<label for="source-google">Google</label>
+										</div>
+
+										<div class="feedback__checkbox-item">
+											<input type="checkbox" name="source" value="friends" id="source-friends"
+												aria-describedby="source-hint" />
+											<label for="source-friends">Vänner</label>
+										</div>
+									</fieldset>
+								</div>
+
+								<!-- Textfält -->
+								<div class="feedback__field">
+									<label for="msg">Vad kan vi göra bättre?</label>
+									<textarea name="message" id="msg" rows="5"></textarea>
+								</div>
+
+								<!-- Submit knapp -->
+								<button type="submit" class="feedback__submit-button">Skicka</button>
+						</form>
+					</div>
+				</dialog>
+
+			</aside>
+		</footer>
+
+</body>
+
+</html>
